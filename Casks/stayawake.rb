@@ -1,6 +1,6 @@
 cask "stayawake" do
-  version "1.4.0"
-  sha256 "a491175eec028c98a0d1bb4635f7a6c70f6285a34d530f3c693d5d0b3154b5fa"
+  version "1.5.0"
+  sha256 "80523ee7e890192a06f9971be34cd97e09e7df4a4e5fd8f03a29a897ca626b4f"
 
   url "https://github.com/pratiknayakprojects-dev/StayAwake/releases/download/v#{version}/StayAwake.dmg"
   name "StayAwake"
